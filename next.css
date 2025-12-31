@@ -1,0 +1,77 @@
+body {
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe6ef, #ffd1e6);
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Card */
+.container {
+    max-width: 700px;
+    background: #fff;
+    padding: 45px 50px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(255, 90, 140, 0.25);
+    z-index: 2;
+    animation: fadeIn 1.2s ease;
+}
+
+/* Heading */
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 36px;
+    text-align: center;
+    color: #ff4d79;
+    margin-bottom: 25px;
+}
+
+/* Message */
+.message {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+    text-align: center;
+}
+
+/* Hearts */
+.hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.heart {
+    position: absolute;
+    color: #ff6b9c;
+    font-size: 18px;
+    animation: fall linear infinite;
+    opacity: 0.85;
+}
+
+/* Animations */
+@keyframes fall {
+    from {
+        transform: translateY(-10vh);
+    }
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
